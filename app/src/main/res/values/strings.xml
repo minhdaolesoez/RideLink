@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RideLink</string>
+    <string name="notification_channel_name">Intercom session</string>
+    <string name="notification_channel_description">Keeps the RideLink intercom microphone and network link alive.</string>
+</resources>

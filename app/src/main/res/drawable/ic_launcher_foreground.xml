@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Helmet silhouette with an intercom wave mark, kept inside the 66dp safe zone. -->
+    <path
+        android:fillColor="#FF7A1A"
+        android:pathData="M36,66 C36,49 46,35 61,35 C73,35 81,44 81,56 L81,66 C81,69 79,71 76,71 L41,71 C38,71 36,69 36,66 Z" />
+    <path
+        android:fillColor="#0A0D10"
+        android:pathData="M47,56 C47,49 52,45 60,45 C67,45 72,50 72,57 L72,60 L47,60 Z" />
+    <path
+        android:fillColor="#0A0D10"
+        android:pathData="M40,66 L77,66 L77,70 L40,70 Z" />
+    <path
+        android:fillColor="#5BE37D"
+        android:pathData="M27,50 C24,55 24,62 27,67 L30,65 C28,61 28,56 30,52 Z M84,50 L81,52 C83,56 83,61 81,65 L84,67 C87,62 87,55 84,50 Z" />
+</vector>

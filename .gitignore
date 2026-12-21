@@ -1,0 +1,30 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+**/build/
+app/.cxx/
+.cxx/
+externalNativeBuild/
+
+# Local machine configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing material (never commit private keys)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# OS files
+.DS_Store
+Thumbs.db
